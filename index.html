@@ -1,102 +1,170 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio Saya</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f5f5;
-      color: #333;
-    }
-
-    header {
-      background: #111;
-      color: white;
-      padding: 40px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 28px;
-    }
-
-    header p {
-      margin-top: 10px;
-      color: #bbb;
-    }
-
-    section {
-      max-width: 800px;
-      margin: auto;
-      padding: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 15px;
-      margin: 10px 0;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 10px 15px;
-      background: #111;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-      margin-top: 10px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 14px;
-      color: #777;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Edukasi Minimalis</title>
+    <!-- Tailwind CSS CDN untuk performa cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans JP', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <!-- Google Fonts untuk font yang bersih dan mendukung karakter/kanji jika diperlukan -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            background-color: #fcfcfc;
+            color: #2d3748;
+        }
+    </style>
 </head>
+<body class="antialiased selection:bg-neutral-100">
 
-<body>
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-neutral-100">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <!-- Logo / Nama -->
+            <a href="#" class="text-lg font-semibold tracking-tight text-neutral-800 flex items-center gap-2">
+                <span class="text-xl font-bold bg-neutral-900 text-white w-7 h-7 flex items-center justify-center rounded">研</span>
+                <span>KanjiLab</span>
+            </a>
+            
+            <!-- Navigasi -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-500">
+                <a href="#" class="hover:text-neutral-900 transition-colors">Belajar</a>
+                <a href="#" class="hover:text-neutral-900 transition-colors">Kamus</a>
+                <a href="#" class="hover:text-neutral-900 transition-colors">Progres</a>
+                <a href="#" class="bg-neutral-900 text-white px-4 py-1.5 rounded-full hover:bg-neutral-800 transition-colors text-xs font-normal">Mulai</a>
+            </nav>
+            
+            <!-- Mobile Menu Buger (Simpel) -->
+            <button class="md:hidden text-neutral-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </header>
 
-  <header>
-    <h1>Nama Kamu</h1>
-    <p>Web Developer | Designer | Freelancer</p>
-  </header>
+    <!-- HERO SECTION -->
+    <section class="max-w-5xl mx-auto px-6 pt-16 pb-20 text-center md:text-left md:flex md:items-center md:justify-between gap-12">
+        <div class="max-w-xl">
+            <span class="inline-block text-xs font-medium tracking-wider text-neutral-400 uppercase mb-3">Metode Efektif & Bersih</span>
+            <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight leading-tight mb-4">
+                Kuasai Kanji tanpa <br class="hidden md:inline"><span class="text-neutral-400 font-light">rasa kewalahan.</span>
+            </h1>
+            <p class="text-base text-neutral-500 leading-relaxed mb-8 max-w-md mx-auto md:mx-0">
+                Belajar dengan tampilan yang tenang, terstruktur, dan fokus sepenuhnya pada ingatan Anda. Bebas gangguan visual.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4">
+                <a href="#" class="w-full sm:w-auto text-center bg-neutral-900 text-white px-6 py-3 rounded-xl text-sm font-medium hover:bg-neutral-800 transition-all shadow-sm">
+                    Mulai Belajar Sekarang
+                </a>
+                <a href="#" class="w-full sm:w-auto text-center border border-neutral-200 text-neutral-600 px-6 py-3 rounded-xl text-sm font-medium hover:bg-neutral-50 transition-all">
+                    Pelajari Metode
+                </a>
+            </div>
+        </div>
+        <!-- Ilustrasi/Elemen Visual Khas Kanji (Minimalis) -->
+        <div class="hidden md:flex items-center justify-center w-80 h-80 bg-neutral-50 rounded-3xl border border-neutral-100 relative shadow-sm">
+            <span class="text-[120px] font-bold text-neutral-200/80 select-none">道</span>
+            <span class="absolute bottom-6 text-xs text-neutral-400 font-mono">michi — jalan / prinsip</span>
+        </div>
+    </section>
 
-  <section>
-    <h2>Tentang Saya</h2>
-    <div class="card">
-      Halo! Saya seorang web developer yang membuat website sederhana, cepat, dan responsif.
-    </div>
+    <hr class="max-w-5xl mx-auto border-neutral-100">
 
-    <h2>Project</h2>
-    <div class="card">
-      <h3>Project 1</h3>
-      <p>Website company profile sederhana.</p>
-    </div>
+    <!-- MAIN CONTENT (GRID/CARDS) -->
+    <main class="max-w-5xl mx-auto px-6 py-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+                <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-2">Materi Pembelajaran</h2>
+                <p class="text-sm text-neutral-400">Pilih level atau kategori yang ingin Anda kuasai hari ini.</p>
+            </div>
+            <a href="#" class="text-xs font-medium text-neutral-500 hover:text-neutral-900 transition-colors mt-4 md:mt-0 flex items-center gap-1">
+                Lihat semua materi 
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-3 h-3">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75" />
+                </svg>
+            </a>
+        </div>
 
-    <div class="card">
-      <h3>Project 2</h3>
-      <p>Landing page bisnis lokal.</p>
-    </div>
+        <!-- Grid Responsif -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="group bg-white p-6 rounded-2xl border border-neutral-100 hover:border-neutral-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-10 h-10 bg-neutral-50 rounded-xl flex items-center justify-center text-neutral-700 font-bold mb-4 border border-neutral-100 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        N5
+                    </div>
+                    <h3 class="text-base font-semibold text-neutral-800 mb-2">Kanji Dasar (JLPT N5)</h3>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        103 karakter paling dasar termasuk angka, hari, dan arah yang sering muncul di sekitar kita.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-50 flex items-center justify-between text-xs text-neutral-400">
+                    <span>103 Karakter</span>
+                    <span class="text-neutral-600 font-medium group-hover:translate-x-1 transition-transform">Buka →</span>
+                </div>
+            </div>
 
-    <h2>Kontak</h2>
-    <div class="card">
-      <p>Email: kamu@email.com</p>
-      <a class="btn" href="mailto:kamu@email.com">Hubungi Saya</a>
-    </div>
-  </section>
+            <!-- Card 2 -->
+            <div class="group bg-white p-6 rounded-2xl border border-neutral-100 hover:border-neutral-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-10 h-10 bg-neutral-50 rounded-xl flex items-center justify-center text-neutral-700 font-bold mb-4 border border-neutral-100 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        N4
+                    </div>
+                    <h3 class="text-base font-semibold text-neutral-800 mb-2">Kanji Pemula (JLPT N4)</h3>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        Tambahan 181 karakter untuk memahami percakapan sehari-hari dan instruksi kerja sederhana.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-50 flex items-center justify-between text-xs text-neutral-400">
+                    <span>181 Karakter</span>
+                    <span class="text-neutral-600 font-medium group-hover:translate-x-1 transition-transform">Buka →</span>
+                </div>
+            </div>
 
-  <footer>
-    © 2026 Nama Kamu. All rights reserved.
-  </footer>
+            <!-- Card 3 -->
+            <div class="group bg-white p-6 rounded-2xl border border-neutral-100 hover:border-neutral-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-10 h-10 bg-neutral-50 rounded-xl flex items-center justify-center text-neutral-700 font-bold mb-4 border border-neutral-100 group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+                        工
+                    </div>
+                    <h3 class="text-base font-semibold text-neutral-800 mb-2">Kosakata Industri</h3>
+                    <p class="text-xs text-neutral-400 leading-relaxed">
+                        Fokus pada istilah teknis lapangan, keselamatan kerja (Anzen), dan petunjuk operasional pabrik.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-50 flex items-center justify-between text-xs text-neutral-400">
+                    <span>Khusus Pekerja</span>
+                    <span class="text-neutral-600 font-medium group-hover:translate-x-1 transition-transform">Buka →</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-neutral-50 border-t border-neutral-100 py-12 text-xs text-neutral-400">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 KanjiLab. Didisain dengan prinsip kesederhanaan.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-neutral-600 transition-colors">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-neutral-600 transition-colors">Syarat Ketentuan</a>
+            </div>
+        </div>
+    </footer>
 
 </body>
 </html>
